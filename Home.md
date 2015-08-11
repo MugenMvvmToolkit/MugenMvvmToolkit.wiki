@@ -6,7 +6,7 @@
 
 ### Slack ###
 
-We are happy to discuss the toolkit on Slack. Please [www.mugenmvvmtoolkit.com](request your login).
+We are happy to discuss the toolkit on Slack. Please request your login here: [www.mugenmvvmtoolkit.com](request your login).
 
 ### Tutorial ###
 
