@@ -4,6 +4,12 @@
 
 [Coming Soon]
 
-## Topics ##
+### Slack ###
+
+We are happy to discuss the toolkit on Slack. Please [www.mugenmvvmtoolkit.com](request your login).
+
+### Tutorial ###
+
+### Topics ###
 
 [Saving and restoring State for your ViewModel](https://github.com/MugenMvvmToolkit/MugenMvvmToolkit/wiki/Saving-and-restoring-State-for-your-ViewModel)
